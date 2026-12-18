@@ -21,7 +21,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jet52/jetredline.git",
-        "ref": "v4.36.0"
+        "ref": "v4.37.0"
       },
       "description": "Edit and proofread ND appellate opinions, orders, and bench memos — tracked-changes output with Redbook and Bluebook checks."
     },
@@ -57,7 +57,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/jet52/jetcite.git",
-        "ref": "v3.2.0"
+        "ref": "v3.3.0"
       },
       "description": "Parse American legal citations and generate links to official government sources."
     }
